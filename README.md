@@ -10,9 +10,9 @@ This is my portfolio, built as a desktop you can explore in your browser. Open a
 
 A conventional portfolio would have been a clean page with a grid of projects. I wanted to make something more personal, something that felt like the place where I actually do the work. My Mac is my everyday desktop. I move between Finder, Terminal, and a handful of open windows all day, and I wanted you to get a little of that experience when you visit.
 
-That’s why the windows behave like windows. You can open a project, leave it where it is, try another app, and come back to it. I also added a few things I’d enjoy on my own desktop. The Workspace menu lets you trade the beach for a forest, and there’s a little arcade game tucked away in Finder. You can spend a minute playing around or go straight to the work.
+That’s why the windows behave like windows. You can open a project, leave it where it is, try another app, and come back to it. I added one thing I’d enjoy on my own desktop. The Workspace menu lets you trade the beach for a forest without losing your place.
 
-[![Looping demo of the live portfolio showing Finder, Screen view, Terminal, Heat Sink, and the forest workspace](docs/assets/portfolio-demo.gif)](https://omsawkare-portfolio.vercel.app/?view=desktop)
+[![Looping demo of the live portfolio showing Finder, Screen view, Terminal, and the forest workspace](docs/assets/portfolio-desktop-tour.gif)](https://omsawkare-portfolio.vercel.app/?view=desktop)
 
 [View a still preview](docs/assets/portfolio-laptop.jpg)
 
@@ -28,7 +28,7 @@ That’s why the windows behave like windows. You can open a project, leave it w
 
 Open **Finder → Documents** for my résumé and certificates, or try `projects` in **Terminal**. The **Workspace** menu lets you zoom out to the 3D laptop without losing your place.
 
-If you have a minute, **Finder → Apps → Heat Sink** is a small arcade game I built. **Camera** also reacts to hand gestures when you turn it on. Camera data stays on your device.
+**Camera** reacts to hand gestures when you turn it on. Camera data stays on your device.
 
 Browsing on a phone? The portfolio opens as a page by default. You can still try the interactive desktop whenever you like.
 
