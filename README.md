@@ -6,7 +6,15 @@ This is my portfolio, built as a desktop you can explore in your browser. Open a
 
 [**Try the desktop →**](https://omsawkare-portfolio.vercel.app/?view=desktop) · [Browse the projects](https://omsawkare-portfolio.vercel.app/?view=reading#reading-projects)
 
-[![The 3D laptop with Finder open to my projects](docs/assets/portfolio-laptop.jpg)](https://omsawkare-portfolio.vercel.app/?view=desktop)
+## Why I built a desktop
+
+A conventional portfolio would have been a clean page with a grid of projects. I wanted to make something more personal, something that felt like the place where I actually do the work. My Mac is my everyday desktop. I move between Finder, Terminal, and a handful of open windows all day, and I wanted you to get a little of that experience when you visit.
+
+That’s why the windows behave like windows. You can open a project, leave it where it is, try another app, and come back to it. I also added a few things I’d enjoy on my own desktop. The Workspace menu lets you trade the beach for a forest, and there’s a little arcade game tucked away in Finder. You can spend a minute playing around or go straight to the work.
+
+[![Looping demo of the live portfolio showing Finder, Screen view, Terminal, Heat Sink, and the forest workspace](docs/assets/portfolio-demo.gif)](https://omsawkare-portfolio.vercel.app/?view=desktop)
+
+[View a still preview](docs/assets/portfolio-laptop.jpg)
 
 ## Start with a project
 
