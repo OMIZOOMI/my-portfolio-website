@@ -1,31 +1,31 @@
 # Om Sawkare · Interactive Portfolio
 
-**Explore my work by opening a laptop in your browser.**
+**Hi, I’m Om. I build tools that help people see what happened and figure out what to do next.**
 
-This portfolio doubles as a project. Pull up case studies in Finder, type `projects` in Terminal, or step into a 3D workspace and keep the same apps open as you switch views.
+This is my portfolio, built as a desktop you can explore in your browser. Open a project in Finder, type a command in Terminal, or jump straight to the case studies.
 
-[**Open the live portfolio →**](https://omsawkare-portfolio.vercel.app/) · [Go straight to projects](https://omsawkare-portfolio.vercel.app/?view=reading#reading-projects)
+[**Try the desktop →**](https://omsawkare-portfolio.vercel.app/?view=desktop) · [Browse the projects](https://omsawkare-portfolio.vercel.app/?view=reading#reading-projects)
 
-[![Laptop view of the portfolio with Finder open to the Projects folder against the Beach workspace](docs/assets/portfolio-laptop.jpg)](https://omsawkare-portfolio.vercel.app/)
+[![The 3D laptop with Finder open to my projects](docs/assets/portfolio-laptop.jpg)](https://omsawkare-portfolio.vercel.app/?view=desktop)
 
-## How to explore
+## Start with a project
 
-- **Finder** — Open **Projects** to explore the work, or **Documents** for my résumé and certificates.
-- **Terminal** — Try `help`, `projects`, `project veyra`, or `skills`.
-- **Workspace** — Switch between the full-page desktop and the 3D laptop. In Laptop view, you can change the scenery or pause it.
-- **Camera and Heat Sink** — Try on-device gesture effects in Camera, or find the Heat Sink arcade game under **Finder → Apps**. Camera access requires permission and camera data stays on the device.
-
-On a phone or tablet, the site starts with a reading view that puts the work first. Select **Open interactive desktop** there to try the touch-friendly desktop.
-
-## Selected work
-
-| Project | What I built |
+| Project | The idea |
 | --- | --- |
-| [Veyra](https://omsawkare-portfolio.vercel.app/projects/veyra) | A website QA tool that shows the page and evidence behind each finding. |
-| [Adobe Brand Audit](https://omsawkare-portfolio.vercel.app/projects/adobe-brand-audit) | A hackathon tool that checks a brand website from four angles and combines the results in one report. |
-| [White Box Detection](https://omsawkare-portfolio.vercel.app/projects/white-box) | A computer vision project to spot a small white paper box among similar-looking objects. |
+| [Veyra](https://omsawkare-portfolio.vercel.app/projects/veyra) | A website checker that shows what broke, where it happened, and the evidence behind it. |
+| [Adobe Brand Audit](https://omsawkare-portfolio.vercel.app/projects/adobe-brand-audit) | A hackathon project that checks how well people and AI assistants can find, read, and use a brand website. |
+| [White Box Detection](https://omsawkare-portfolio.vercel.app/projects/white-box) | A model that spots a small white box among lookalikes in a camera feed. |
 
-## Under the surface
+## Take a look around
+
+Open **Finder → Documents** for my résumé and certificates, or try `projects` in **Terminal**. The **Workspace** menu lets you zoom out to the 3D laptop without losing your place.
+
+If you have a minute, **Finder → Apps → Heat Sink** is a small arcade game I built. **Camera** also reacts to hand gestures when you turn it on. Camera data stays on your device.
+
+Browsing on a phone? The portfolio opens as a page by default. You can still try the interactive desktop whenever you like.
+
+<details>
+<summary><strong>How the desktop works</strong></summary>
 
 **One desktop, two views.** The 3D laptop displays the same live React desktop used in Screen view. Moving the desktop between views preserves open windows and in-progress work. Zustand manages the desktop, window state, and display preferences.
 
@@ -35,7 +35,10 @@ On a phone or tablet, the site starts with a reading view that puts the work fir
 
 Built with **Next.js App Router**, **React**, **TypeScript**, **Three.js / React Three Fiber**, **Zustand**, and **MediaPipe Tasks Vision**. Hosted on Vercel.
 
-## Run locally
+</details>
+
+<details>
+<summary><strong>Run it locally</strong></summary>
 
 Use Node.js 24 and npm.
 
@@ -56,6 +59,8 @@ npm run build
 ```
 
 The build checks the bundled MediaPipe model and WebAssembly files before compiling. For deployments on a different domain, set `PORTFOLIO_PUBLIC_ORIGIN` to its public HTTPS origin before building.
+
+</details>
 
 ## Asset credits
 

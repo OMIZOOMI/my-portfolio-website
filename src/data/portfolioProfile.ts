@@ -2,9 +2,8 @@
 export const PORTFOLIO_PROFILE = {
   name: "Om Sawkare",
   role: "Computer vision, AI workflows, and backend development.",
-  purpose: "An interactive portfolio of the things I build and the ideas behind them.",
   education: "Final-year Computer Science student at Vellore Institute of Technology.",
-  introduction: "I build tools that help people inspect website issues, understand data, and make sense of what a camera sees.",
+  introduction: "I build tools that show what happened and what to do next, from finding a broken link to spotting an object on camera.",
   email: "sawkare.om@gmail.com",
   github: "https://github.com/OMIZOOMI",
   linkedin: "https://www.linkedin.com/in/om-sawkare",

@@ -49,7 +49,7 @@ test("the overview renders identity, both featured projects and working contact 
   const { PortfolioOverview } = load(resolve(root, "src/components/portfolio/PortfolioOverview.tsx"));
   const html = renderToStaticMarkup(createElement(PortfolioOverview));
   assert.ok(html.includes(profile.name));
-  assert.ok(html.includes(profile.role));
+  assert.ok(html.includes(profile.introduction));
   assert.ok(html.includes(profile.education));
   assert.ok(html.includes(`mailto:${profile.email}`));
   assert.ok(html.includes(profile.github) && html.includes(profile.linkedin));

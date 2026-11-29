@@ -27,8 +27,8 @@ export function PortfolioOverview({ page = false }: { page?: boolean } = {}) {
         <h1 id="reading-title" tabIndex={-1}>{profile.name}</h1>
         <p className={pageStyles.role}>{profile.introduction}</p>
         <div className={pageStyles.actions}>
-          <a className={pageStyles.primary} href="#reading-projects">See my work <ArrowDownRight size={18} aria-hidden="true" /></a>
-          <Link className={pageStyles.secondary} href="/?view=desktop" prefetch={false} scroll={false}><Monitor size={18} aria-hidden="true" /> Open interactive desktop</Link>
+          <a className={pageStyles.primary} href="#reading-projects">Browse the projects <ArrowDownRight size={18} aria-hidden="true" /></a>
+          <Link className={pageStyles.secondary} href="/?view=desktop" prefetch={false} scroll={false}><Monitor size={18} aria-hidden="true" /> Try the desktop</Link>
         </div>
       </section>
       <section className={pageStyles.section} id="reading-projects" tabIndex={-1} aria-labelledby="reading-projects-title">
@@ -55,7 +55,7 @@ export function PortfolioOverview({ page = false }: { page?: boolean } = {}) {
       </section>
       <section className={pageStyles.section} id="reading-about" aria-labelledby="reading-about-title">
         <h2 id="reading-about-title">About me</h2>
-        <p>I’m a final-year Computer Science student at Vellore Institute of Technology. I like building tools that show people the evidence behind a result.</p>
+        <p>I’m a final-year Computer Science student at Vellore Institute of Technology. I like building things you can try for yourself, and showing you how I made them.</p>
       </section>
       <section className={`${pageStyles.section} ${pageStyles.contact}`} id="reading-contact" tabIndex={-1} aria-labelledby="reading-contact-title">
         <h2 id="reading-contact-title">Get in touch</h2>
@@ -71,19 +71,16 @@ export function PortfolioOverview({ page = false }: { page?: boolean } = {}) {
   </main>;
   return <div className={styles.overviewContent}>
     <section id="portfolio-about" tabIndex={-1} aria-labelledby="portfolio-overview-title">
-      <p className={styles.eyebrow}>The person behind the desktop</p>
       <h2 id="portfolio-overview-title">Hi, I’m {profile.name}.</h2>
-      <p className={styles.lead}>{profile.role}</p>
-      <p>{profile.education} {profile.introduction}</p>
-      <p className={styles.smallPrint}>{profile.purpose}</p>
+      <p className={styles.lead}>{profile.introduction}</p>
+      <p>{profile.education}</p>
       <div className={styles.actionRow}>
         <PortfolioDesktopAction action="about">More about me</PortfolioDesktopAction>
         <Link href="/?view=reading" prefetch={false} scroll={false}>Read as a page</Link>
       </div>
     </section>
     <section id="portfolio-projects" tabIndex={-1} aria-labelledby="portfolio-projects-title">
-      <p className={styles.eyebrow}>Selected work</p>
-      <h2 id="portfolio-projects-title">Two projects to start with</h2>
+      <h2 id="portfolio-projects-title">Start with a project</h2>
       <div className={styles.featuredProjects}>
         {featured.map(project => <article key={project.id}>
           <p className={styles.projectStatus}>{project.status}</p>
@@ -99,8 +96,7 @@ export function PortfolioOverview({ page = false }: { page?: boolean } = {}) {
       <PortfolioDesktopAction action="projects">Explore all projects</PortfolioDesktopAction>
     </section>
     <section id="portfolio-contact" tabIndex={-1} aria-labelledby="portfolio-contact-title">
-      <p className={styles.eyebrow}>Get in touch</p>
-      <h2 id="portfolio-contact-title">Let’s make something useful.</h2>
+      <h2 id="portfolio-contact-title">Say hello</h2>
       <p><a href={`mailto:${profile.email}`}>{profile.email}</a></p>
       <div className={styles.actionRow}>
         <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>

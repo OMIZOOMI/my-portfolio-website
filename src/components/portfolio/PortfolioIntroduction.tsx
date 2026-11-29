@@ -234,7 +234,7 @@ export function PortfolioIntroduction({ active, available, onOverview, welcomeVi
     }}>
     <div className={styles.topline}><span id="portfolio-introduction-progress">{phase === "welcome" ? "A quick introduction" : `Step ${steps.indexOf(step) + 1} of ${steps.length}`}</span>
       <GlassButton type="button" onClick={() => useIntroductionStore.getState().skip()}>{phase === "welcome" ? "Dismiss" : "Skip"}</GlassButton></div>
-    {phase === "welcome" ? <>{title}<p>I build computer vision tools, AI workflows, and backend systems. Explore my work or take a short desktop tour.</p>
+    {phase === "welcome" ? <>{title}<p>This desktop is my portfolio. I build tools that find website issues and spot objects on camera. Pick a project or take a quick tour.</p>
       <div className={styles.actions}>
         <GlassButton type="button" disabled={!available} onClick={() => { useIntroductionStore.getState().skip(); runPortfolioAction("projects"); }}>Explore projects</GlassButton>
         <GlassButton type="button" onClick={() => useIntroductionStore.getState().start(!!document.querySelector('[data-screen-surface]'))}>Take a tour</GlassButton>

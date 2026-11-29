@@ -84,7 +84,7 @@ function harness() {
 
 test("welcome preserves ordinary focus, identifies Om immediately and offers semantic optional actions", () => {
   const h = harness(); h.render(); h.render();
-  assert.equal(h.document.activeElement.name, "body"); assert.match(h.text(h.output), /Om Sawkare/); assert.match(h.text(h.output), /computer vision/i);
+  assert.equal(h.document.activeElement.name, "body"); assert.match(h.text(h.output), /Om Sawkare/); assert.match(h.text(h.output), /spot objects on camera/i);
   for (const label of ["Take a tour", "Dismiss", "Explore projects"]) assert.ok(h.nodes.some(node => node.type === "button" && h.text(node) === label));
   assert.equal(h.events.size, 1); h.click("Dismiss"); h.render(); assert.equal(h.output, null); assert.equal(h.events.size, 0); assert.equal(h.document.activeElement.name, "overview"); h.cleanup();
 });
